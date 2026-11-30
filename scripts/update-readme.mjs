@@ -4,11 +4,20 @@ import { readFileSync, writeFileSync } from "node:fs";
 const REPOS = [
   "ericjuta/omp-optchat",
   "ericjuta/omp-jevify",
+  "ericjuta/omp-board",
+  "ericjuta/omp-charm",
+  "ericjuta/codex-lb",
   "ericjuta/ate-nix",
   "ericjuta/isodia-mcp",
+  "ericjuta/blog-template",
+  "ericjuta/make-cicd-faster-skill",
   "askgina/plugins",
+  "askgina/cyber",
   "askgina/os",
 ];
+
+// Keep the block to the freshest work; repos are sorted by last commit first.
+const MAX_ENTRIES = 10;
 
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || "";
 
@@ -73,6 +82,7 @@ async function main() {
     }
   }
   items.sort((a, b) => new Date(b.date) - new Date(a.date));
+  items.length = Math.min(items.length, MAX_ENTRIES);
 
   const shortName = (r) => r.replace(/^ericjuta\//, "");
   const nameCol = Math.max(...items.map((i) => shortName(i.repo).length), 15);
