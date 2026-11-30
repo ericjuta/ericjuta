@@ -8,6 +8,8 @@ const REPOS = [
   "ericjuta/omp-charm",
   "ericjuta/codex-lb",
   "ericjuta/ate-nix",
+  "ericjuta/linux",
+  "ericjuta/linux-aurora",
   "ericjuta/isodia-mcp",
   "ericjuta/blog-template",
   "ericjuta/make-cicd-faster-skill",
