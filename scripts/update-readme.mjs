@@ -14,13 +14,15 @@ const REPOS = [
   "ericjuta/isodia-mcp",
   "ericjuta/blog-template",
   "ericjuta/make-cicd-faster-skill",
+  "ericjuta/abliterated-pareto",
+  "ericjuta/artexpot-rs",
   "askgina/plugins",
   "askgina/cyber",
   "askgina/os",
 ];
 
 // Keep the block to the freshest work; repos are sorted by last commit first.
-const MAX_ENTRIES = 10;
+const MAX_ENTRIES = 13;
 
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || "";
 
