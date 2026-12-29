@@ -2,11 +2,17 @@ import { execFileSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 
 const REPOS = [
+  "ericjuta/omb",
   "ericjuta/omp-diataxis-jevify",
   "ericjuta/omp-optchat",
+  "ericjuta/omp-local-spotlight",
+  "ericjuta/omp-fe-sdlc",
+  "ericjuta/omp-icm-jevify",
+  "ericjuta/omp-fireworks-nexus",
   "ericjuta/omp-jevify",
   "ericjuta/omp-board",
   "ericjuta/omp-charm",
+  "ericjuta/tern-bypane",
   "ericjuta/codex-lb",
   "ericjuta/ate-nix",
   "ericjuta/linux",
